@@ -17,6 +17,8 @@
   </p>
 </div>
 
+> **Fork notice:** This repository is a fork of [RAG Benchmarking](https://github.com/aiexponent/rag-benchmarking), originally created by AI Exponent LLC and attributed to its original authors. This fork preserves the upstream Apache 2.0 license and attribution while documenting independent modifications made in this repository. See [LICENSE](LICENSE), [NOTICE](NOTICE), and [FORK_NOTES.md](FORK_NOTES.md).
+
 ---
 
 > **RAG Benchmarking provides empirical, deterministic accuracy and faithfulness evidence for EU AI Act Article 15 (Accuracy, Robustness, Cybersecurity) and Annex IV technical documentation. Apache 2.0, AS IS.**
